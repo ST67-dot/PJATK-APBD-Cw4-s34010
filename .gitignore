@@ -1,0 +1,50 @@
+# Rider IDE files
+.idea/
+*.sln.iml
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio files (in case you open with VS too)
+*.VC.db
+*.VC.opendb
+*.vs/
+
+# Rider workspace settings (optional to keep locally)
+*.idea/workspace.xml
+*.idea/tasks.xml
+*.idea/dictionaries/
+*.idea/.name
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider local history
+.idea/.idea.LocalHistory/
+
+# DotCover coverage files
+*.dotCover
+
+# Resharper files
+_ReSharper*/
+*.DotSettings.user
+RefactoringRenewalExample.sln
